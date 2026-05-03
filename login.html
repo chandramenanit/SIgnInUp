@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Beyond Borders</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+
+    <!-- LEFT HERO -->
+    <div class="auth-hero">
+      <div class="auth-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80')"></div>
+      <div class="auth-hero-overlay"></div>
+      <div class="auth-brand">
+        <div class="auth-brand-dot">
+          <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        </div>
+        <span class="auth-brand-name">Beyond Borders</span>
+      </div>
+      <div class="auth-hero-content">
+        <p class="auth-hero-tagline">Welcome Back</p>
+        <h1 class="auth-hero-title">Beyond Borders</h1>
+        <p class="auth-hero-sub">Unlock the world. Let your wanderlust lead you to your dream destinations.</p>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="auth-form-panel">
+      <div class="auth-form-box">
+        <h2 class="auth-title">Sign In</h2>
+        <p class="auth-subtitle">Welcome back! Please enter your details.</p>
+
+        <div id="loginError" style="display:none; padding:0.8rem 1rem; background:rgba(255,87,87,0.1); border:1px solid rgba(255,87,87,0.35); border-radius:10px; color:#ff5757; font-size:0.88rem; margin-bottom:1.2rem; animation: fadeIn 0.3s ease;">
+          ❌ Invalid email or password. Please try again.
+        </div>
+
+        <form id="loginForm" novalidate>
+          <div class="form-group">
+            <label class="form-label">Email Address</label>
+            <div class="input-wrap">
+              <input type="email" id="loginEmail" class="form-input" placeholder="jonathan@email.com" autocomplete="email">
+            </div>
+            <span class="field-error" id="loginEmailErr">Enter a valid email address</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">Password</label>
+            <div class="input-wrap">
+              <input type="password" id="loginPassword" class="form-input" placeholder="Your password" autocomplete="current-password">
+              <button type="button" class="toggle-pw" data-target="loginPassword">👁</button>
+            </div>
+            <span class="field-error" id="loginPasswordErr">Password is required</span>
+          </div>
+
+          <div class="forgot-row">
+            <a href="#" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <div class="form-group" style="margin-top:1rem;">
+            <label class="checkbox-row">
+              <input type="checkbox" id="rememberMe">
+              Remember me for 30 days
+            </label>
+          </div>
+
+          <button type="submit" class="btn-primary">Sign In →</button>
+        </form>
+
+        <div class="divider">or continue with</div>
+        <div class="social-btns">
+          <button class="btn-social">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+            Google
+          </button>
+          <button class="btn-social">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-3.95 2.58-6.06 5.102-6.06 1.4 0 2.56.92 3.44.92.845 0 2.165-1 3.768-1 .6 0 2.606.05 3.954 1.98zm-2.904-2.82c.06-.14.1-.28.1-.43 0-.08-.01-.16-.02-.23-.33-.05-.7-.07-1.07-.07-1.27 0-2.24.66-2.24 1.8 0 .88.5 1.47 1.29 1.47.71 0 1.94-.46 1.94-2.54z"/></svg>
+            Apple
+          </button>
+        </div>
+
+        <p class="auth-switch">Don't have an account? <a href="register.html">Sign Up</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

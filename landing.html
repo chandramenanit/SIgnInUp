@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beyond Borders — Explore The World</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-brand-dot">
+        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      </div>
+      Beyond Borders
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="#" class="nav-link" data-page="destinations">Destinations</a></li>
+      <li><a href="#" class="nav-link" data-page="packages">Packages</a></li>
+      <li><a href="#" class="nav-link" data-page="booking">Booking</a></li>
+      <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <span class="nav-user">Hi, <span id="navUserName">Traveller</span></span>
+      <button class="nav-logout" id="logoutBtn">Sign Out</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── PAGE WRAPPER ── -->
+  <main class="page-wrapper">
+
+    <!-- HOME -->
+    <section class="page-section active" id="page-home">
+      <div class="home-hero">
+        <div class="home-hero-bg"></div>
+        <div class="home-hero-gradient"></div>
+        <div class="home-hero-content">
+          <p class="home-hero-eyebrow">I Travel</p>
+          <h1 class="home-hero-title">Beyond<br><em>Borders</em></h1>
+          <p class="home-hero-desc">Unlock the world. Let your wanderlust lead you to your dream destinations — from sun-drenched coastlines to mountain sanctuaries.</p>
+          <div class="home-hero-cta">
+            <button class="btn-cta btn-cta-primary" onclick="showPage('destinations')">Explore Destinations</button>
+            <button class="btn-cta btn-cta-secondary" onclick="showPage('packages')">View Packages</button>
+          </div>
+        </div>
+        <div class="home-stats">
+          <div class="stat-item">
+            <div class="stat-num">120+</div>
+            <div class="stat-label">Destinations</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">48K</div>
+            <div class="stat-label">Happy Travellers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">12Y</div>
+            <div class="stat-label">Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Features -->
+      <div class="home-features">
+        <div class="feature-card">
+          <div class="feature-icon">✈️</div>
+          <h3 class="feature-title">Curated Flights</h3>
+          <p class="feature-text">Hand-picked flight routes with the best airlines, layovers optimised, and price guaranteed.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏨</div>
+          <h3 class="feature-title">Premium Stays</h3>
+          <p class="feature-text">From boutique eco-lodges to five-star resorts — every accommodation is vetted personally.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🗺️</div>
+          <h3 class="feature-title">Expert Guides</h3>
+          <p class="feature-text">Local, certified guides who reveal the soul of every destination, not just the postcard version.</p>
+        </div>
+      </div>
+
+      <div class="footer">
+        © 2026 <span>Beyond Borders</span>. All rights reserved. &nbsp;·&nbsp; Terms &nbsp;·&nbsp; Privacy
+      </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="page-section" id="page-destinations">
+      <div class="page-hero" style="background-image: linear-gradient(180deg, rgba(11,17,32,0) 0%, #0b1120 100%), url('https://images.unsplash.com/photo-1488085061387-422e29b40080?w=1400&q=70')">
+        <div class="page-hero-content">
+          <p class="page-hero-label">Discover the world</p>
+          <h1 class="page-hero-title">Popular<br>Destinations</h1>
+        </div>
+      </div>
+      <div class="dest-grid">
+        <div class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=70')"></div>
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <p class="dest-card-country">United Kingdom</p>
+            <h3 class="dest-card-name">London</h3>
+            <span class="dest-card-tag">Culture & History</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1549144511-f099e773c147?w=600&q=70')"></div>
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <p class="dest-card-country">Japan</p>
+            <h3 class="dest-card-name">Tokyo</h3>
+            <span class="dest-card-tag">Futuristic & Zen</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=600&q=70')"></div>
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <p class="dest-card-country">Italy</p>
+            <h3 class="dest-card-name">Venice</h3>
+            <span class="dest-card-tag">Romance & Art</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=70')"></div>
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <p class="dest-card-country">France</p>
+            <h3 class="dest-card-name">Paris</h3>
+            <span class="dest-card-tag">Fashion & Cuisine</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=70')"></div>
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <p class="dest-card-country">Japan</p>
+            <h3 class="dest-card-name">Kyoto</h3>
+            <span class="dest-card-tag">Temples & Tradition</span>
+          </div>
+        </div>
+        <div class="dest-card">
+          <div class="dest-card-img" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=70')"></div>
+          <div class="dest-card-overlay"></div>
+          <div class="dest-card-content">
+            <p class="dest-card-country">UAE</p>
+            <h3 class="dest-card-name">Dubai</h3>
+            <span class="dest-card-tag">Luxury & Desert</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer">© 2026 <span>Beyond Borders</span>. All rights reserved.</div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="page-section" id="page-packages">
+      <div class="page-hero" style="background-image: linear-gradient(180deg, rgba(11,17,32,0) 0%, #0b1120 100%), url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1400&q=70')">
+        <div class="page-hero-content">
+          <p class="page-hero-label">Tailored for you</p>
+          <h1 class="page-hero-title">Travel<br>Packages</h1>
+        </div>
+      </div>
+      <div class="packages-grid">
+        <div class="package-card">
+          <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1549144511-f099e773c147?w=600&q=70')">
+            <span class="package-badge">🔥 Best Seller</span>
+          </div>
+          <div class="package-body">
+            <h3 class="package-title">Tokyo Discovery</h3>
+            <div class="package-meta">
+              <span>📅 7 Days</span>
+              <span>👥 2–6 People</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <p class="package-desc">From neon-lit Shibuya to serene Asakusa — experience the full spectrum of Japan's capital city.</p>
+            <div class="package-footer">
+              <div class="package-price">$1,299 <small>/ person</small></div>
+              <button class="btn-book" onclick="showPage('booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=70')">
+            <span class="package-badge">✨ Premium</span>
+          </div>
+          <div class="package-body">
+            <h3 class="package-title">Paris Romance</h3>
+            <div class="package-meta">
+              <span>📅 5 Days</span>
+              <span>👥 2 People</span>
+              <span>⭐ 4.8</span>
+            </div>
+            <p class="package-desc">Eiffel Tower sunsets, Seine river cruises, and the finest bistros in the City of Light.</p>
+            <div class="package-footer">
+              <div class="package-price">$1,850 <small>/ person</small></div>
+              <button class="btn-book" onclick="showPage('booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=70')">
+            <span class="package-badge">💎 Luxury</span>
+          </div>
+          <div class="package-body">
+            <h3 class="package-title">Dubai Grandeur</h3>
+            <div class="package-meta">
+              <span>📅 6 Days</span>
+              <span>👥 2–4 People</span>
+              <span>⭐ 5.0</span>
+            </div>
+            <p class="package-desc">Sky-high dining, golden dunes, and 5-star resorts in the world's most spectacular city.</p>
+            <div class="package-footer">
+              <div class="package-price">$2,400 <small>/ person</small></div>
+              <button class="btn-book" onclick="showPage('booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=600&q=70')">
+            <span class="package-badge">🎨 Cultural</span>
+          </div>
+          <div class="package-body">
+            <h3 class="package-title">Venice & Tuscany</h3>
+            <div class="package-meta">
+              <span>📅 8 Days</span>
+              <span>👥 2–8 People</span>
+              <span>⭐ 4.7</span>
+            </div>
+            <p class="package-desc">Gondola rides through timeless canals and vineyard lunches in the rolling Tuscan hills.</p>
+            <div class="package-footer">
+              <div class="package-price">$1,680 <small>/ person</small></div>
+              <button class="btn-book" onclick="showPage('booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=70')">
+            <span class="package-badge">🏔️ Adventure</span>
+          </div>
+          <div class="package-body">
+            <h3 class="package-title">Swiss Alps Trek</h3>
+            <div class="package-meta">
+              <span>📅 10 Days</span>
+              <span>👥 4–12 People</span>
+              <span>⭐ 4.9</span>
+            </div>
+            <p class="package-desc">Glacier crossings, alpine meadows, and charming mountain villages for the true adventurer.</p>
+            <div class="package-footer">
+              <div class="package-price">$2,100 <small>/ person</small></div>
+              <button class="btn-book" onclick="showPage('booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+        <div class="package-card">
+          <div class="package-img" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70')">
+            <span class="package-badge">🏝️ Beach</span>
+          </div>
+          <div class="package-body">
+            <h3 class="package-title">Maldives Escape</h3>
+            <div class="package-meta">
+              <span>📅 7 Days</span>
+              <span>👥 2 People</span>
+              <span>⭐ 5.0</span>
+            </div>
+            <p class="package-desc">Overwater bungalows, crystal lagoons, and coral reefs — total serenity at the edge of the world.</p>
+            <div class="package-footer">
+              <div class="package-price">$3,200 <small>/ person</small></div>
+              <button class="btn-book" onclick="showPage('booking')">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer">© 2026 <span>Beyond Borders</span>. All rights reserved.</div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="page-section" id="page-booking">
+      <div class="page-hero" style="background-image: linear-gradient(180deg, rgba(11,17,32,0) 0%, #0b1120 100%), url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1400&q=70')">
+        <div class="page-hero-content">
+          <p class="page-hero-label">Reserve your seat</p>
+          <h1 class="page-hero-title">Book a<br>Journey</h1>
+        </div>
+      </div>
+      <div class="booking-layout">
+        <div class="booking-info">
+          <h2 class="booking-info-title">Your Adventure Awaits</h2>
+          <p class="booking-info-text">Fill in your details and we'll arrange everything — from flight connections to hotel check-in. Our travel specialists handle the planning so you can focus on the experience.</p>
+          <ul class="booking-perks">
+            <li><span class="perk-dot">✓</span> Free cancellation up to 48 hours before departure</li>
+            <li><span class="perk-dot">✓</span> Price-match guarantee on all packages</li>
+            <li><span class="perk-dot">✓</span> 24/7 on-trip support from local experts</li>
+            <li><span class="perk-dot">✓</span> All-inclusive options available on request</li>
+            <li><span class="perk-dot">✓</span> Instant confirmation via email & SMS</li>
+          </ul>
+        </div>
+        <div class="booking-form-card">
+          <h3 class="booking-form-title">Booking Details</h3>
+          <form id="bookingForm" novalidate>
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" id="bkName" class="form-input" placeholder="Your full name">
+              <span class="field-error" id="bkNameErr">Name is required</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Destination</label>
+              <select id="bkDest" class="form-select">
+                <option value="">Select a destination…</option>
+                <option>London, UK</option>
+                <option>Tokyo, Japan</option>
+                <option>Paris, France</option>
+                <option>Venice, Italy</option>
+                <option>Dubai, UAE</option>
+                <option>Kyoto, Japan</option>
+                <option>Swiss Alps</option>
+                <option>Maldives</option>
+              </select>
+              <span class="field-error" id="bkDestErr">Please select a destination</span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Travel Date</label>
+                <input type="date" id="bkDate" class="form-input">
+                <span class="field-error" id="bkDateErr">Choose a future date</span>
+              </div>
+              <div class="form-group">
+                <label class="form-label">No. of Travellers</label>
+                <select id="bkPeople" class="form-select">
+                  <option value="">Select…</option>
+                  <option>1</option><option>2</option><option>3</option>
+                  <option>4</option><option>5</option><option>6+</option>
+                </select>
+                <span class="field-error" id="bkPeopleErr">Required</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Package Type</label>
+              <select id="bkType" class="form-select">
+                <option value="">Select package…</option>
+                <option>Economy</option>
+                <option>Standard</option>
+                <option>Premium</option>
+                <option>Luxury</option>
+              </select>
+              <span class="field-error" id="bkTypeErr">Please select a package</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Special Requests</label>
+              <textarea id="bkNotes" class="form-textarea" placeholder="Dietary requirements, accessibility needs, anniversary surprises…" rows="3"></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Confirm Booking →</button>
+            <div class="success-msg" id="bookingSuccess">
+              🎉 Booking confirmed! Check your email for details.
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer">© 2026 <span>Beyond Borders</span>. All rights reserved.</div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page-section" id="page-contact">
+      <div class="page-hero" style="background-image: linear-gradient(180deg, rgba(11,17,32,0) 0%, #0b1120 100%), url('https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?w=1400&q=70')">
+        <div class="page-hero-content">
+          <p class="page-hero-label">We're here</p>
+          <h1 class="page-hero-title">Get In<br>Touch</h1>
+        </div>
+      </div>
+      <div class="contact-layout">
+        <div>
+          <h2 class="contact-info-title">Let's Plan Your<br><em>Dream Trip</em></h2>
+          <p class="contact-info-text">Whether you have a question about a destination, need help customising a package, or just want to talk travel — our team is always ready to help.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <div class="contact-item-label">Office</div>
+                <div class="contact-item-val">12 Explorer Lane, Bengaluru 560001</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-val">hello@beyondborders.travel</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <div class="contact-item-label">Phone</div>
+                <div class="contact-item-val">+91 80 4567 8900</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🕐</span>
+              <div>
+                <div class="contact-item-label">Hours</div>
+                <div class="contact-item-val">Mon – Sat, 9 AM to 7 PM IST</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-card">
+          <h3 class="contact-form-title">Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" id="ctName" class="form-input" placeholder="Your name">
+              <span class="field-error" id="ctNameErr">Name is required</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address</label>
+              <input type="email" id="ctEmail" class="form-input" placeholder="you@email.com">
+              <span class="field-error" id="ctEmailErr">Enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Subject</label>
+              <select id="ctSubject" class="form-select">
+                <option value="">Select a topic…</option>
+                <option>General Enquiry</option>
+                <option>Package Information</option>
+                <option>Booking Support</option>
+                <option>Cancellation / Refund</option>
+                <option>Partnership</option>
+              </select>
+              <span class="field-error" id="ctSubjectErr">Please select a subject</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea id="ctMessage" class="form-textarea" placeholder="Tell us how we can help…" rows="5"></textarea>
+              <span class="field-error" id="ctMessageErr">Message must be at least 20 characters</span>
+            </div>
+            <button type="submit" class="btn-primary">Send Message →</button>
+            <div class="success-msg" id="contactSuccess">
+              ✅ Message sent! We'll get back to you within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer">© 2026 <span>Beyond Borders</span>. All rights reserved.</div>
+    </section>
+
+  </main>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" style="display:none">
+    <span id="toastIcon">✈️</span>
+    <span id="toastMsg"></span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
